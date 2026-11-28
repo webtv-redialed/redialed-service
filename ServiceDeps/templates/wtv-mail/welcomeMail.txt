@@ -1,4 +1,4 @@
-From: Athena Funderburg <hiden64@webtv.zone>
+From: Jar Head <JarHead@webtv.zone>
 Subject: Welcome to WebTV!
 
 Welcome to WebTV!
@@ -20,7 +20,7 @@ Chat lets you talk with people all over the world with IRC (Internet Relay Chat)
  
 Discuss lets you talk to fellow WebTV users about a multitude of topics, separated into groups.
  
-Messenger lets you to talk to your friends via the MSN Messenger service, though nowadays we use CrossTalk.
+Messenger lets you to talk to your friends via CrossTalk's MSN Messenger service.
  
 Page Builder lets you create your own web page, hosted via the WebTV network.
  
@@ -30,6 +30,8 @@ Centers let you read news and other info, like weather. You can find them at the
  
 You can type in a Web address (URL) by pressing the Options key on your remote or keyboard, then selecting "go to". You can also press the Go to button on your keyboard.
  
-That just about covers it. If you have any questions, don't hesitate to send me an email!
+For some fun websites to visit, check out Things to try!
+ 
+That just about covers it. If you have any questions, don't hesitate to send me a message!
  
 Have fun!
