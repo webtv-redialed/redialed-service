@@ -652,7 +652,7 @@ switch (infoCenter) {
 			data += `<br><br>
 								 <blackface><font color=#000000 size=-1>Forecast</font></blackface><br><br>
 						   <tr>
-							  <td align="center" valign=middle href="proto://www.weather.com">
+							  <td align="center" valign=middle href="client:showalert?message=This%20feature%20is%20not%20yet%20available.">
 							  <table cellspacing=0 cellpadding=0 transition=light>
 							  <tr>`;
 
@@ -710,7 +710,7 @@ switch (infoCenter) {
 		</tr>
 						   <tr>
 							  <td HEIGHT=46 align=right valign=MIDDLE>
-								 <font color=#345463 size=-1>&#128;&nbsp;</font><a href="proto://www.weather.com"><font color=#345463 size=-1><b>more weather from ${this.minisrv_config.services["wtv-center"].wxProviderLong}</b></font></a>
+								 <font color=#345463 size=-1>&#128;&nbsp;</font><a href="client:showalert?message=This%20feature%20is%20not%20yet%20available."><font color=#345463 size=-1><b>more weather from ${this.minisrv_config.services["wtv-center"].wxProviderLong}</b></font></a>
 						   <tr>
 							  <td height=5>
 						</table>
@@ -2666,7 +2666,7 @@ href="client:showalert?message=great%2C%20where%27s%20eBay" selected >
 <BR><FONT SIZE=2 COLOR="#181818">Buy and sell at Classifieds 2000.</FONT>
 </TD>
 <TD ABSWIDTH=217 VALIGN=MIDDLE
-href="client:showalert?message=${socket.remoteAddress}" selected >
+href="client:showalert?message=sorry" selected >
 <img src="ROMCache/centers/aroundtown/logo_whowhere.gif" height=48 width=55 ALIGN=LEFT>
 <img src="wtv-home:/ROMCache/Spacer.gif" ALIGN=LEFT width=1 height=40>
 <FONT SIZE=3 COLOR="#DEDEA5" EFFECT=SHADOW><B>White Pages</B></FONT>
@@ -2736,7 +2736,7 @@ href="client:showalert?message=no" selected >
 </TR>
 <TR BGCOLOR="#214A52">
 <TD>
-&nbsp;&nbsp;<A href="proto://www.weather.com/" nocolor><font color="#BDBDBD" SIZE="-1">Forecast for <B>${cityName}, ${cityState}</B></FONT></A>
+&nbsp;&nbsp;<A href="client:showalert?message=This%20feature%20is%20not%20yet%20available." nocolor><font color="#BDBDBD" SIZE="-1">Forecast for <B>${cityName}, ${cityState}</B></FONT></A>
 </TD>
 </TR>
 <TR ABSHEIGHT=110 BGCOLOR="#214A52">
@@ -2770,7 +2770,7 @@ href="client:showalert?message=no" selected >
 			data += `
 <TD ABSWIDTH=77 ALIGN=LEFT VALIGN=TOP>
 <img src="wtv-home:/ROMCache/Spacer.gif" width=7 height=11><BR>
-<a href="proto://www.weather.com/"><img src="ROMCache/centers/aroundtown/weatherchannel.gif" ABSWIDTH=68></a><BR>
+<a href="client:showalert?message=This%20feature%20is%20not%20yet%20available."><img src="ROMCache/centers/aroundtown/weatherchannel.gif" ABSWIDTH=68></a><BR>
 </TD>
 </TR>
 </TABLE>`;

@@ -211,21 +211,6 @@ to fellow users of the CrossTalk service.</font>
 <td height=20>
 <tr>
 <td>
-<table cellspacing=0 cellpadding=0 href="wtv-chat:/MakeChatPage?host=irc.libera.chat&port=6667&channel=Protoweb">
-<tr>
-<td width=13>
-<td valign=top>
-<table cellspacing=0 cellpadding=0>
-<tr>
-<td maxlines=1>
-<font size=-1 color=189CD6><b>ProtoWeb</b></font>
-</table>
-<table cellspacing=0 cellpadding=0>
-<tr>
-<td maxlines=5>
-<font size=-2>A channel for users of the ProtoWeb service.</font>
-</table>
-</table>
 <tr>
 <td height=20>
 </table>

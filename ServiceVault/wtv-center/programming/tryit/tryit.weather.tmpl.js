@@ -59,10 +59,10 @@ data = `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
 			<font size=5>
 
 			<!--- INSERT INTRODUCTORY LINE OR SENTENCE HERE, BUT COMPENSATE BY REDUCING THE 'VERTICAL HEIGHT" BELOW !--->
-			<spacer type=vertical height=38><br>
-			<A HREF="proto://www.weather.com/" selected>
-			Visit ProtoWeb's <b>The Weather Channel</b> re-creation</A>
-			<spacer type=vertical height=24><br>
+			<spacer type=vertical height=48><br>
+			<A HREF="wtv-center:/center?info=News#weather" selected>
+			Check the forecast in the News center</A>
+			<spacer type=vertical height=32><br>
 			<A HREF="http://weather.maniac.com/">
 			Get text forecasts from <b>A Text-Only Weather Service</b></A>		
 			</font>
