@@ -1,0 +1,37 @@
+{% comment %} 2026 WebTV Redialed {% endcomment %}
+{% assign title = "About WebTV" %}
+{% assign display = "noscroll" %}
+{% assign randomAssSpace = "true" %}
+{% layout "wtv-home/credits" %}
+
+{% block content %}
+<td WIDTH=532 HEIGHT=236 VALIGN=top ALIGN=left>
+<p>Your {% if manufacturer == "Sony" %}
+Sony Internet Terminal was made by <a href="http://theoldnet.com/get?url=sony.com&year=1998&scripts=false&decode=false" selected>Sony Electronics</a>.
+{% elsif manufacturer == "Philips" %}
+Philips Multimedia Access Terminal was made by <a href="http://theoldnet.com/get?decode=true&scripts=false&timestamp=19970607150047&url=http://www.magnavox.com/hottechnology/webtv/webtv.html" selected>Philips Smart Connect </a>.
+{% elsif manufacturer == "Philips-Mont" %}
+Philips Multimedia Access Terminal was made by <a href="http://theoldnet.com/get?decode=true&scripts=false&timestamp=19970607150047&url=http://www.magnavox.com/hottechnology/webtv/webtv.html" selected>Philips Smart Connect </a>.
+{% elsif manufacturer == "Mitsubishi" %}
+Mitsubishi WebTV Plus Receiver was made by <a href="http://theoldnet.com/get?url=mitsubishi.com&year=1999&scripts=false&decode=false">Mitsubishi Electric</a>.
+{% elsif manufacturer == "Samsung" %}
+Samsung WebTV Plus Receiver was made by <a href="http://theoldnet.com/get?decode=false&scripts=false&year=2001&url=http://samsungusa.com//cgi-bin/nabc/home/b2c_home_samsungusa.jsp">Samsung Electronics Co., Ltd.</a>
+{% elsif manufacturer == "EchoStar" %}
+EchoStar satellite receiver was made by <a href="http://theoldnet.com/get?url=echostar.com&year=2000&scripts=false&decode=false">EchoStar Communications Corporation.</a>
+{% else %}
+prototype WebTV-compatible Internet {% if hasTVExperience %}receiver{% else %}terminal{% endif %} is provided by WebTV Networks, Inc.
+{% endif %}
+<p>The <a href="http://webtv.zone">WebTV Redialed service</a> is not affiliated with WebTV Networks/Microsoft or any of its partners.
+{% comment %}Originally, not all of the manufacturers got the AltoCom credits line even though they made boxes that had a softmodem. I think WebTV just screwed up.{% endcomment %}
+{% if hasSoftmodem %}
+<p>
+56k softmodem supplied by <a href="http://theoldnet.com/get?url=altocom.com&year=2000&scripts=false&decode=true">AltoCom, Inc.</a>
+</p>
+<p>
+<center>
+<a href="http://theoldnet.com/get?url=altocom.com&year=2000&scripts=false&decode=false"><img src="wtv-home:/images/altoComLogo.gif"></a>
+</center>
+</p>
+{% endif %}
+</tr></td>
+{% endblock %}

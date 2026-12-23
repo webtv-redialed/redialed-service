@@ -24,6 +24,9 @@ PageBuilderVault/http_pb/*
 !PageBuilderVault/http_pb/index.html
 !PageBuilderVault/http_pb/clipart/*
 
+# MacOS being itself
+.DS_Store
+
 # User-specific files
 *.rsuser
 *.suo
